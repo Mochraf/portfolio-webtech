@@ -1,65 +1,148 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="nl-BE">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home - Mohamed Achraf Azidan</title>
-    <meta name="description" content="Welkom op de website van Mohamed Achraf Azidan, IT-student Systeem- en netwerkbeheer." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/tailwind.css" />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body class="flex flex-col min-h-screen text-gray-800">
-    
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 z-50 shadow-md">Ga naar de inhoud</a>
-    <header class="max-w-6xl mx-auto px-4 py-6 flex flex-wrap items-center justify-between border-b border-gray-200">
-      <a href="index.html" class="flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700 rounded-sm">
-        <img src="images/logo.png" alt="Logo" class="h-10 w-auto rounded object-contain" />
-      </a>
-      <input type="checkbox" id="menu-knop" class="peer sr-only" />
-      <label for="menu-knop" tabindex="0" class="cursor-pointer rounded-lg border border-gray-300 bg-white px-3 py-2 text-gray-700 hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-blue-700 md:hidden">
-        Menu
-      </label>
-      <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto mt-4 md:mt-0">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Achraf Azidan - IT-portfolio</title>
+  <meta name="description" content="Portfolio van Mohamed Achraf Azidan, student System & Network Management aan AP Hogeschool met interesse in cybersecurity.">
+  <link rel="canonical" href="https://mohamedachraf-azidan.netlify.app/">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#0f172a">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:site_name" content="Mohamed Achraf Azidan">
+  <meta property="og:title" content="Mohamed Achraf Azidan - IT-portfolio">
+  <meta property="og:description" content="Portfolio van Mohamed Achraf Azidan, student System & Network Management aan AP Hogeschool met interesse in cybersecurity.">
+  <meta property="og:url" content="https://mohamedachraf-azidan.netlify.app/">
+  <meta property="og:image" content="https://mohamedachraf-azidan.netlify.app/images/sfeerbeeld-1.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/dark-mode.js"></script>
+  <script defer src="js/menu.js"></script>
+  <script defer src="js/script.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohamed Achraf Azidan",
+  "url": "https://mohamedachraf-azidan.netlify.app/",
+  "jobTitle": "Student System & Network Management",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "AP Hogeschool"
+  },
+  "knowsAbout": [
+    "netwerkbeheer",
+    "Windows Server",
+    "Linux",
+    "cybersecurity"
+  ]
+}
+  </script>
+</head>
+<body class="flex min-h-screen flex-col bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
+  <header class="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-2 border-b border-gray-200 px-4 py-4 dark:border-gray-700">
+    <a href="index.html" class="rounded-sm "><img src="images/logo.png" alt="Logo van Mohamed Achraf Azidan" width="40" height="40" class="h-10 w-auto"></a>
+    <button type="button" id="modus-knop" class="rounded-lg bg-gray-200 px-3 py-2 text-sm text-gray-900 hover:bg-gray-300 md:order-3 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 ">Donkere modus</button>
+    <input type="checkbox" id="menu-knop" class="peer sr-only">
+    <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 text-gray-700 peer-focus-visible:outline-2 peer-focus-visible:outline-blue-700 md:hidden dark:border-gray-600 dark:text-gray-200">Menu</label>
+      <nav id="hoofdmenu" aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:order-2 md:block md:w-auto">
         <ul class="flex flex-col md:flex-row md:gap-1">
-          <li><a href="index.html" class="block px-4 py-2 rounded-lg bg-blue-100 text-blue-800 font-semibold focus-visible:outline-2 focus-visible:outline-blue-700">Home</a></li>
-          <li><a href="portfolio.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100 hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-blue-700 transition-colors">Projecten</a></li>
-          <li><a href="contact.html" class="block px-4 py-2 rounded-lg text-gray-700 hover:bg-gray-100 hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-blue-700 transition-colors">Contact</a></li>
+          <li><a href="index.html" aria-current="page" class="block rounded-lg bg-blue-100 px-4 py-2 font-semibold text-blue-800 dark:bg-sky-900 dark:text-sky-100 ">Home</a></li>
+          <li class="group relative">
+            <a href="portfolio.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Projecten</a>
+            <ul class="hidden md:absolute md:left-0 md:top-full md:z-10 md:min-w-64 md:rounded-lg md:border md:border-gray-300 md:bg-white md:p-2 md:shadow-sm md:group-hover:block md:group-focus-within:block md:dark:border-gray-700 md:dark:bg-gray-900">
+            <li><a href="project-thuisnetwerk.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Thuisnetwerk met VLAN's</a></li>
+            <li><a href="project-backupserver.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Linux-backupserver</a></li>
+            <li><a href="project-active-directory.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Active Directory-domein</a></li>
+            <li><a href="project-databasemigratie.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Databasemigratie naar SQL</a></li>
+            <li><a href="project-powershell.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Automatiseren met PowerShell</a></li>
+            <li><a href="project-fortiweb.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">FortiWeb-firewall voor een webapplicatie</a></li>
+          </ul>
+          </li>
+          <li><a href="contact.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Contact</a></li>
         </ul>
       </nav>
-    </header>
+  </header>
+  <div class="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8 lg:grid-cols-3">
+    <main id="inhoud" class="lg:col-span-2">
+      <section class="rounded-lg bg-[url(../images/sfeerbeeld-1.jpg)] bg-cover bg-center bg-slate-800 bg-blend-multiply px-6 py-16 text-center">
+        <h1 class="text-3xl font-bold tracking-tight text-white md:text-5xl">Mohamed Achraf Azidan</h1>
+        <p class="mx-auto mt-3 max-w-lg text-lg text-gray-100">Student System &amp; Network Management met een grote interesse in cybersecurity.</p>
+        <a href="portfolio.html" class="mt-6 inline-flex items-center gap-2 rounded-lg bg-white px-5 py-2 font-semibold text-gray-900 hover:bg-gray-100 ">
+          Bekijk mijn projecten
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </section>
 
+      <section class="mt-10">
+        <h2 class="text-2xl font-bold">Over mij</h2>
+        <p class="mt-3 max-w-2xl leading-relaxed text-gray-700 dark:text-gray-300">Ik studeer System &amp; Network Management aan AP Hogeschool en volg sinds dit academiejaar ook HR-Support. Daarvoor deed ik Elektro- en Informatietechniek aan de Spectrumschool. Die technische basis helpt me nog elke dag: ik weet hoe een installatie in elkaar zit voor ik er software op zet.</p>
+        <p class="mt-3 max-w-2xl leading-relaxed text-gray-700 dark:text-gray-300">Tijdens mijn zomers werkte ik bij Novartis in Puurs, waar ik installaties onderhield en technische documentatie en Excel-sjablonen bijhield, en bij Atlas Copco in Wilrijk, waar ik technische kits klaarzette voor servicetechniekers. Daar leerde ik nauwkeurig werken volgens vaste richtlijnen. Naast mijn studies werk ik in de horeca en in de supermarkt, en dat leert je klanten helpen en rustig blijven als het druk is.</p>
+        <p class="mt-3 max-w-2xl leading-relaxed text-gray-700 dark:text-gray-300">Op deze site verzamel ik de projecten die ik tijdens mijn opleiding bouwde. Ik spreek Nederlands en Berbers als moedertaal, vlot Engels, gevorderd Arabisch en basis Frans.</p>
+      </section>
 
-    <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-3 gap-8 w-full">
-      <main id="inhoud" class="lg:col-span-2 flex flex-col gap-8">
-        <section class="bg-[url(../images/sfeerbeeld-1.jpg)] bg-cover bg-center bg-slate-800 bg-blend-overlay px-8 py-24 rounded-2xl shadow-sm border border-gray-200 text-center flex flex-col items-center justify-center">
-          <h1 class="mb-4 text-4xl md:text-5xl font-bold tracking-tight text-white drop-shadow-md">Welkom op mijn website</h1>
-          <p class="mb-8 text-lg text-gray-200 max-w-lg drop-shadow-sm">Ik ben Mohamed Achraf Azidan, student Systeem- en netwerkbeheer. Bekijk mijn realisaties en ontdek wat ik kan.</p>
-          <a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white hover:bg-blue-700 transition-colors shadow-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-400">
-            Bekijk mijn projecten
-          </a>
-        </section>
-      </main>
+      <section class="mt-10">
+        <h2 class="text-2xl font-bold">Waar ik mee werk</h2>
+        <ul class="mt-3 list-disc space-y-1 pl-6 text-gray-700 dark:text-gray-300">
+          <li><strong>Systemen:</strong> Windows Server met Active Directory, en Linux met de command-line</li>
+          <li><strong>Netwerken:</strong> TCP/IP, routing en switching, en virtuele machines met VMware</li>
+          <li><strong>Data en scripts:</strong> SQL, Python, PowerShell en een beetje C#</li>
+          <li><strong>Web:</strong> HTML, Tailwind CSS en JavaScript, zoals op deze site</li>
+          <li><strong>Kantoor:</strong> Microsoft 365, met Excel als sterkste punt</li>
+        </ul>
+      </section>
 
-      <aside class="bg-white p-8 rounded-2xl border border-gray-200 shadow-sm h-fit flex flex-col gap-8">
-        <div>
-            <div class="flex items-center gap-4 mb-4">
-              <img src="images/profielfoto.jpg" alt="Portretfoto van Mohamed Achraf Azidan" width="400" height="400" class="size-16 rounded-full object-cover shadow-sm ring-2 ring-gray-100" />
-              <h2 class="font-bold text-xl text-gray-900">Over mij</h2>
-            </div>
-            <p class="text-sm text-gray-600 leading-relaxed">
-              Hallo, mijn naam is Mohamed Achraf Azidan. Ik ben een IT-student met interesse in cybersecurity. Op mijn portfolio laat ik zien aan welke projecten ik tijdens mijn opleiding werk en welke kennis en vaardigheden ik daarbij ontwikkel.
-            </p>
-        </div>
-      </aside>
-    </div>
-
-    
-    <footer class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between py-8 border-t border-gray-200 text-sm text-gray-500 mt-auto">
-      <p>&copy; 2026 Mohamed Achraf Azidan</p>
-    </footer>
-
-  </body>
+      <section class="mt-10">
+        <h2 class="text-2xl font-bold">Opleiding en ervaring</h2>
+        <table class="mt-3 w-full border-collapse text-sm">
+          <caption class="mb-2 text-left text-gray-600 dark:text-gray-400">Mijn opleidingen</caption>
+          <thead class="bg-gray-100 dark:bg-gray-800">
+            <tr>
+              <th scope="col" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600">Opleiding</th>
+              <th scope="col" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600">School</th>
+              <th scope="col" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600">Periode</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600 font-normal">HR-Support</th><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">AP Hogeschool</td><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">09.2026 - heden</td></tr>
+            <tr><th scope="row" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600 font-normal">System &amp; Network Management</th><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">AP Hogeschool</td><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">09.2025 - heden</td></tr>
+            <tr><th scope="row" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600 font-normal">Elektro- en Informatietechniek</th><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">Spectrumschool</td><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">07.2022 - 06.2024</td></tr>
+          </tbody>
+        </table>
+        <table class="mt-6 w-full border-collapse text-sm">
+          <caption class="mb-2 text-left text-gray-600 dark:text-gray-400">Mijn werkervaring</caption>
+          <thead class="bg-gray-100 dark:bg-gray-800">
+            <tr>
+              <th scope="col" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600">Functie</th>
+              <th scope="col" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600">Bedrijf</th>
+              <th scope="col" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600">Periode</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600 font-normal">Onderhoudstechnicus en administratief medewerker</th><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">Novartis, Puurs</td><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">06.2025 - 08.2025</td></tr>
+            <tr><th scope="row" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600 font-normal">Logistiek en technisch medewerker</th><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">Atlas Copco, Wilrijk</td><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">06.2026 - 08.2026</td></tr>
+            <tr><th scope="row" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600 font-normal">Service- en allroundmedewerker</th><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">Albert Heijn, Antwerpen</td><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">11.2021 - 07.2026</td></tr>
+            <tr><th scope="row" class="border border-gray-300 px-4 py-2 text-left dark:border-gray-600 font-normal">Horecamedewerker</th><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">El Rodizio, Antwerpen</td><td class="border border-gray-300 px-4 py-2 dark:border-gray-600">05.2026 - heden</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <aside class="h-fit rounded-lg border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
+      <img src="images/profielfoto.jpg" alt="Portretfoto van Mohamed Achraf Azidan" width="400" height="400" class="size-20 rounded-full object-cover">
+      <h2 class="mt-4 text-lg font-bold">Contact</h2>
+      <p class="mt-2 text-sm leading-relaxed text-gray-700 dark:text-gray-300">Ik sta open voor stages, leerkansen en IT-projecten.</p>
+      <p class="mt-3 text-sm"><a href="mailto:azidanmochraf@gmail.com" class="text-blue-700 underline hover:text-blue-900 dark:text-sky-300 dark:hover:text-sky-100 ">azidanmochraf@gmail.com</a></p>
+      <p class="mt-3 text-sm"><a href="contact.html" class="text-blue-700 underline hover:text-blue-900 dark:text-sky-300 dark:hover:text-sky-100 ">Naar het contactformulier</a></p>
+    </aside>
+  </div>
+  <footer class="mx-auto mt-auto w-full max-w-6xl border-t border-gray-200 px-4 py-6 text-sm text-gray-600 dark:border-gray-700 dark:text-gray-400">
+    <p>&copy; <span data-jaar>2026</span> Mohamed Achraf Azidan</p>
+  </footer>
+</body>
 </html>

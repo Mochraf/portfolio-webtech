@@ -1,2 +1,15 @@
-body { font-family: "Poppins", sans-serif; background-color: #f9fafb; }
+body { font-family: "Poppins", sans-serif; }
 html { scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+html.dark a:focus-visible, html.dark button:focus-visible {
+  outline-color: #7dd3fc;
+}

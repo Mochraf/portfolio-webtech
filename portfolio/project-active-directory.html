@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active Directory-domein - Mohamed Achraf Azidan</title>
+  <meta name="description" content="Active Directory-domein: configuratie van een Windows Server 2022-domein met GPO's en gebruikersbeheer.">
+  <link rel="canonical" href="https://mohamedachraf-azidan.netlify.app/project-active-directory.html">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#0f172a">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:site_name" content="Mohamed Achraf Azidan">
+  <meta property="og:title" content="Active Directory-domein - Mohamed Achraf Azidan">
+  <meta property="og:description" content="Active Directory-domein: configuratie van een Windows Server 2022-domein met GPO's en gebruikersbeheer.">
+  <meta property="og:url" content="https://mohamedachraf-azidan.netlify.app/project-active-directory.html">
+  <meta property="og:image" content="https://mohamedachraf-azidan.netlify.app/images/sfeerbeeld-1.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/dark-mode.js"></script>
+  <script defer src="js/menu.js"></script>
+  <script defer src="js/script.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Active Directory-domein",
+  "description": "Active Directory-domein: configuratie van een Windows Server 2022-domein met GPO's en gebruikersbeheer.",
+  "url": "https://mohamedachraf-azidan.netlify.app/project-active-directory.html",
+  "inLanguage": "nl-BE",
+  "author": {
+    "@type": "Person",
+    "name": "Mohamed Achraf Azidan",
+    "url": "https://mohamedachraf-azidan.netlify.app/"
+  }
+}
+  </script>
+</head>
+<body class="flex min-h-screen flex-col bg-white text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
+  <header class="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-2 border-b border-gray-200 px-4 py-4 dark:border-gray-700">
+    <a href="index.html" class="rounded-sm "><img src="images/logo.png" alt="Logo van Mohamed Achraf Azidan" width="40" height="40" class="h-10 w-auto"></a>
+    <button type="button" id="modus-knop" class="rounded-lg bg-gray-200 px-3 py-2 text-sm text-gray-900 hover:bg-gray-300 md:order-3 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 ">Donkere modus</button>
+    <input type="checkbox" id="menu-knop" class="peer sr-only">
+    <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 text-gray-700 peer-focus-visible:outline-2 peer-focus-visible:outline-blue-700 md:hidden dark:border-gray-600 dark:text-gray-200">Menu</label>
+      <nav id="hoofdmenu" aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:order-2 md:block md:w-auto">
+        <ul class="flex flex-col md:flex-row md:gap-1">
+          <li><a href="index.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Home</a></li>
+          <li class="group relative">
+            <a href="portfolio.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Projecten</a>
+            <ul class="hidden md:absolute md:left-0 md:top-full md:z-10 md:min-w-64 md:rounded-lg md:border md:border-gray-300 md:bg-white md:p-2 md:shadow-sm md:group-hover:block md:group-focus-within:block md:dark:border-gray-700 md:dark:bg-gray-900">
+            <li><a href="project-thuisnetwerk.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Thuisnetwerk met VLAN's</a></li>
+            <li><a href="project-backupserver.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Linux-backupserver</a></li>
+            <li><a href="project-active-directory.html" aria-current="page" class="block rounded-lg bg-blue-100 px-4 py-2 font-semibold text-blue-800 dark:bg-sky-900 dark:text-sky-100 ">Active Directory-domein</a></li>
+            <li><a href="project-databasemigratie.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Databasemigratie naar SQL</a></li>
+            <li><a href="project-powershell.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Automatiseren met PowerShell</a></li>
+            <li><a href="project-fortiweb.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">FortiWeb-firewall voor een webapplicatie</a></li>
+          </ul>
+          </li>
+          <li><a href="contact.html" class="block rounded-lg px-4 py-2 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800 ">Contact</a></li>
+        </ul>
+      </nav>
+  </header>
+  <div class="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8 lg:grid-cols-3">
+    <main id="inhoud" class="lg:col-span-2">
+      <h1 class="text-3xl font-bold tracking-tight">Active Directory-domein</h1>
+      <figure class="mt-4">
+        <img src="images/sfeerbeeld-3.jpg" alt="Bureau met drie schermen vol code, grafieken en een netwerkkaart" width="1400" height="788" fetchpriority="high" class="aspect-video w-full rounded-lg object-cover">
+        <figcaption class="mt-2 text-sm text-gray-600 dark:text-gray-400">Sfeerbeeld bij het project, gemaakt met AI.</figcaption>
+      </figure>
+      <p class="mt-2 max-w-2xl leading-relaxed text-gray-700 dark:text-gray-300">Een volledig domein op Windows Server 2022, waarin gebruikers, computers en regels centraal beheerd worden.</p>
+      <section class="mt-8">
+        <h2 class="text-xl font-bold">Wat ik maakte</h2>
+        <p class="mt-2 max-w-2xl leading-relaxed text-gray-700 dark:text-gray-300">Ik zette de server op als domeincontroller met Active Directory en maakte gebruikers en groepen aan. Met groepsbeleid (GPO's) legde ik instellingen vast die automatisch op de computers van het domein komen.</p>
+      </section>
+      <section class="mt-8">
+        <h2 class="text-xl font-bold">Gebruikte tools</h2>
+        <ul class="mt-2 list-disc space-y-1 pl-6 text-gray-700 dark:text-gray-300"><li>Windows Server 2022</li><li>Active Directory</li><li>Groepsbeleid (GPO's)</li></ul>
+      </section>
+      <p class="mt-8"><a href="portfolio.html" class="text-blue-700 underline hover:text-blue-900 dark:text-sky-300 dark:hover:text-sky-100 ">Terug naar alle projecten</a></p>
+    </main>
+    <aside class="h-fit rounded-lg border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
+      <img src="images/profielfoto.jpg" alt="Portretfoto van Mohamed Achraf Azidan" width="400" height="400" class="size-20 rounded-full object-cover">
+      <h2 class="mt-4 text-lg font-bold">Contact</h2>
+      <p class="mt-2 text-sm leading-relaxed text-gray-700 dark:text-gray-300">Ik sta open voor stages, leerkansen en IT-projecten.</p>
+      <p class="mt-3 text-sm"><a href="mailto:azidanmochraf@gmail.com" class="text-blue-700 underline hover:text-blue-900 dark:text-sky-300 dark:hover:text-sky-100 ">azidanmochraf@gmail.com</a></p>
+      <p class="mt-3 text-sm"><a href="contact.html" class="text-blue-700 underline hover:text-blue-900 dark:text-sky-300 dark:hover:text-sky-100 ">Naar het contactformulier</a></p>
+    </aside>
+  </div>
+  <footer class="mx-auto mt-auto w-full max-w-6xl border-t border-gray-200 px-4 py-6 text-sm text-gray-600 dark:border-gray-700 dark:text-gray-400">
+    <p>&copy; <span data-jaar>2026</span> Mohamed Achraf Azidan</p>
+  </footer>
+</body>
+</html>

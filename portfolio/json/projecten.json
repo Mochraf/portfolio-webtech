@@ -1,0 +1,44 @@
+[
+  {
+    "titel": "Thuisnetwerk met VLAN's",
+    "samenvatting": "Mijn thuisnetwerk opgesplitst in aparte VLAN's voor werk, IoT en gasten.",
+    "afbeelding": "images/sfeerbeeld-1.jpg",
+    "alt": "Laptop met code op een bureau, met de stad bij avond op de achtergrond",
+    "link": "project-thuisnetwerk.html"
+  },
+  {
+    "titel": "Linux-backupserver",
+    "samenvatting": "Een back-upserver op AlmaLinux die met rsync-scripts automatisch kopieën bewaart.",
+    "afbeelding": "images/sfeerbeeld-2.jpg",
+    "alt": "Rij serverkasten met blauwe netwerkkabels en schermen met een wereldkaart",
+    "link": "project-backupserver.html"
+  },
+  {
+    "titel": "Active Directory-domein",
+    "samenvatting": "Een Windows Server 2022-domein met groepsbeleid (GPO's) en gebruikersbeheer.",
+    "afbeelding": "images/sfeerbeeld-3.jpg",
+    "alt": "Bureau met drie schermen vol code, grafieken en een netwerkkaart",
+    "link": "project-active-directory.html"
+  },
+  {
+    "titel": "Databasemigratie naar SQL",
+    "samenvatting": "Bedrijfsdata verhuisd naar een nieuwe SQL-omgeving, zonder downtime.",
+    "afbeelding": "images/sfeerbeeld-3.jpg",
+    "alt": "Bureau met drie schermen vol code, grafieken en een netwerkkaart",
+    "link": "project-databasemigratie.html"
+  },
+  {
+    "titel": "Automatiseren met PowerShell",
+    "samenvatting": "PowerShell-scripts die herhaalde beheertaken op Windows 11-clients overnemen.",
+    "afbeelding": "images/sfeerbeeld-1.jpg",
+    "alt": "Laptop met code op een bureau, met de stad bij avond op de achtergrond",
+    "link": "project-powershell.html"
+  },
+  {
+    "titel": "FortiWeb-firewall voor een webapplicatie",
+    "samenvatting": "Een web application firewall die een lokaal gehoste webapplicatie beschermt.",
+    "afbeelding": "images/sfeerbeeld-2.jpg",
+    "alt": "Rij serverkasten met blauwe netwerkkabels en schermen met een wereldkaart",
+    "link": "project-fortiweb.html"
+  }
+]
